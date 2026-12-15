@@ -281,6 +281,13 @@ FROM my_table t,
      read_lines_lateral(t.file_path) l;
 ```
 
+## Recipes
+
+One task on each page, with its input files and real output:
+
+- [Show the lines around each match in log files](docs/recipes/lines-around-matches.md)
+- [Read the same lines from many files](docs/recipes/line-range-from-many-files.md)
+
 ## Design Notes
 
 - **Line numbering**: 1-indexed (matches editors, grep, error messages)
